@@ -58,8 +58,26 @@ To evaluate software alternatives effectively, we focus on the five most critica
 ## 2. Test Mainstream Software and Lightweight Alternatives
 
 ### 2.1 Build the Testing Framework and Test Mainstream Software
-* Define standardized testing protocols and user scenarios covering the five core tasks.
-* Benchmark baseline mainstream applications on legacy hardware (resource utilization: RAM, CPU, storage footprint, and subjective responsiveness/UX latency).
+
+For evaluating the metrics we will use the codecarbon calculator to measure the difference between software alternatives on PC. We will also evaluate the simplicity of use and the performance of the software for a specific task.
+
+PC : 
+Tasks :
+- Edit documents (Word vs LibreOffice vs Google Docs)
+- Browse the web (Chrome vs Firefox vs Edge)
+- Send emails (Online webmail)
+- New OS (Windows 10 vs Ubuntu vs Windows 11)
+
+Smartphone :
+Tasks :
+- Messaging and Calling
+- Maps and Navigation
+- Internet Browsing
+- Photo and Video Capture
+
+Old android vs Lineage OS new version
+
+
 
 ### 2.2 Build the Installation & Testing Framework for Alternative Software
 * Identify lightweight, privacy-respecting, and open-source alternatives (e.g., F-Droid catalog, Progressive Web Apps / PWAs, lightweight browsers, and micro-clients).
