@@ -84,6 +84,16 @@ Old android vs Lineage OS new version
 * Establish repeatable deployment and testing procedures on the target testbed.
 * Evaluate alternative solutions against the same performance and usability benchmarks.
 
+
+### 2.3 Testing Framework Propsal
+
+#### Smartphone
+It seems that one of the biggest challenge of mobile obscolescence is the update of the OS, whereas it is a lack of storage or device support. That leads to various issues for application compatibility. We will focus on updating an old phone with a non-official OS custom ROM and see the viability of this solution (feasibility, app compatibility, battery life). We could try use this phone in every day life for getting the critical drowbacks.
+
+
+#### PC
+Laptop and PC obsocence is more difficult and less precise obsolescence (we find less papers). It can be due to update OS (windows 11) or lack of power. However, it's easier to obtain plenty of diferent software than on a smarphone. We could try on one old pc the alternative of famous software for the main task
+
 ---
 
 ## 3. Synthesize the Results
